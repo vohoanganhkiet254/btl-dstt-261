@@ -1,0 +1,8 @@
+.stApp { background: radial-gradient(ellipse at top right, #163039 0%, #0b1220 55%); }
+h1,h2,h3 { letter-spacing: -.035em; }
+[data-testid="stSidebar"] { background: #101c2c; border-right: 1px solid #243447; }
+[data-testid="stMetric"] { background: #142335; border: 1px solid #293d50; border-radius: 14px; padding: 16px; }
+[data-testid="stMetricValue"] { color: #62dfc2; }
+.hero { padding: 22px 26px; border: 1px solid #315263; border-radius: 18px; background: linear-gradient(120deg,#163c42aa,#18263daa); margin-bottom: 24px; }
+.hero p { color: #b3c9d4; }
+.eyebrow { color: #62dfc2; font-size: .8rem; font-weight: 700; letter-spacing: .15em; }
